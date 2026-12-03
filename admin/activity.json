@@ -1,5 +1,14 @@
 [
   {
+    "id": "2e444872-f08b-40c7-a354-453e3ca834b7",
+    "createdAt": "2026-12-03T15:43:56.327Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "042afefb-9abe-4667-91c3-1a594319cc54",
+    "targetName": "Anh-Nam-DH-CAnhan.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "94841fce-cb64-460c-a7e6-51cbe1e627f5",
     "createdAt": "2026-12-03T15:38:41.861Z",
     "action": "submission-created",
