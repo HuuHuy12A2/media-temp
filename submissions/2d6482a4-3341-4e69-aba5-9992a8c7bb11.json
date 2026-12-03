@@ -1,0 +1,25 @@
+{
+  "id": "2d6482a4-3341-4e69-aba5-9992a8c7bb11",
+  "name": "NguyenHuuHuy.jpg",
+  "originalName": "NguyenHuuHuy.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 123600,
+  "tags": [
+    "Nguyenhuuhuy"
+  ],
+  "analysis": [
+    {
+      "keyword": "NguyenHuuHuy",
+      "status": "new",
+      "tag": "Nguyenhuuhuy",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/2d6482a4-3341-4e69-aba5-9992a8c7bb11-NguyenHuuHuy.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-03T15:50:43.950Z",
+  "status": "pending"
+}
