@@ -1,5 +1,14 @@
 [
   {
+    "id": "65b497f3-e043-4ab7-a2db-da37154350e0",
+    "createdAt": "2026-12-03T15:51:22.689Z",
+    "action": "submission-rejected",
+    "actor": "admin",
+    "targetId": "2d6482a4-3341-4e69-aba5-9992a8c7bb11",
+    "targetName": "NguyenHuuHuy.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "4626952b-b0bc-4bda-bafa-6e4437e2f5e4",
     "createdAt": "2026-12-03T15:50:48.057Z",
     "action": "submission-created",
