@@ -1,0 +1,12 @@
+{
+  "id": "e65fcfeb-1372-4db8-95bc-76b5e898239a",
+  "name": "test222 (liên kết thêm)",
+  "description": "Yêu cầu liên kết media gốc vào album con đã duyệt.",
+  "sourceUrls": [
+    "https://cdn.jsdelivr.net/gh/HuuHuy12A2/images@main/images assets/anh-nu-tapthe-funny.jpg"
+  ],
+  "replaceAlbumId": "47b96724-d0c2-4de5-be1e-ddfc2f7b3fdc",
+  "parentAlbumId": "12A2",
+  "status": "pending",
+  "createdAt": "2026-12-06T17:51:33.543Z"
+}
