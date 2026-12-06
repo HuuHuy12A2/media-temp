@@ -1,5 +1,13 @@
 [
   {
+    "id": "f9f1c4b3-7612-4071-9e41-9d0e69a8c232",
+    "createdAt": "2026-12-06T15:10:45.155Z",
+    "action": "subalbum-rejected",
+    "actor": "admin",
+    "targetId": "9a6e5712-19e5-45dd-92c0-aaa4641bb7d5",
+    "targetName": "check"
+  },
+  {
     "id": "68e09c73-42b4-4c1e-8858-84197e270ffd",
     "createdAt": "2026-12-06T15:09:50.259Z",
     "action": "subalbum-requested",
