@@ -1,0 +1,25 @@
+{
+  "id": "5f8f00ca-b82f-4d9b-a591-9e8b140ed02e",
+  "name": "1000590050.jpg",
+  "originalName": "1000590050.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 2090060,
+  "tags": [
+    "1000590050"
+  ],
+  "analysis": [
+    {
+      "keyword": "1000590050",
+      "status": "new",
+      "tag": "1000590050",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/5f8f00ca-b82f-4d9b-a591-9e8b140ed02e-1000590050.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-08T14:33:49.526Z",
+  "status": "pending"
+}
