@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "ff94bff9-73c5-4f66-ae3c-3790e5e95ed0",
+    "createdAt": "2026-12-08T13:16:05.596Z",
+    "action": "subalbum-deleted",
+    "actor": "admin",
+    "targetId": "47b96724-d0c2-4de5-be1e-ddfc2f7b3fdc",
+    "targetName": "test222"
+  }
+]
