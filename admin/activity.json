@@ -1,5 +1,14 @@
 [
   {
+    "id": "542550e0-4559-4fac-b164-8f2d0d8aa5b2",
+    "createdAt": "2026-12-15T12:46:19.972Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "cf18fc49-b46c-4719-a856-b1f22c893729",
+    "targetName": "Anh-DH-tapthe.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "5d977e8f-0d74-47b4-b42b-c976eacd01e1",
     "createdAt": "2026-12-15T12:22:04.525Z",
     "action": "submission-created",
