@@ -1,5 +1,14 @@
 [
   {
+    "id": "945c41d4-cf17-43e5-acf8-b39dfd927ed5",
+    "createdAt": "2026-12-15T12:58:55.698Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "2f70b822-1026-4f14-9fa0-a6815ba8b351",
+    "targetName": "DH-Nam-Anh-Tapthee.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "ef2ccd2c-2ef3-4de0-a71e-6536e75efd56",
     "createdAt": "2026-12-15T12:57:37.809Z",
     "action": "submission-rejected",
