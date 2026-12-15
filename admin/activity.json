@@ -1,5 +1,14 @@
 [
   {
+    "id": "061d24d4-3eea-4c81-9407-17658e69250a",
+    "createdAt": "2026-12-15T13:02:00.743Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "e20091c6-6637-4d34-9066-2b7c760ef47c",
+    "targetName": "Funny-Anh-DH-Nam-CaNhan.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "061e5af9-be03-48bd-a88e-9d9b3b3aa43e",
     "createdAt": "2026-12-15T13:00:42.038Z",
     "action": "submission-approved",
