@@ -1,5 +1,14 @@
 [
   {
+    "id": "719e9166-a7be-46d2-a1c5-3cd77c39c1c8",
+    "createdAt": "2026-12-15T12:53:32.343Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "dca89e3b-efe8-448d-bf8f-f3f9aceb060b",
+    "targetName": "ANh-DH-NAm-TapThe.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "1d949691-2f4e-466d-a92e-cb6728751247",
     "createdAt": "2026-12-15T12:51:56.958Z",
     "action": "submission-approved",
