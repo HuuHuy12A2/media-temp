@@ -1,5 +1,14 @@
 [
   {
+    "id": "061e5af9-be03-48bd-a88e-9d9b3b3aa43e",
+    "createdAt": "2026-12-15T13:00:42.038Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "48bac937-7734-4b4d-b27d-2f68d0c68b6b",
+    "targetName": "Anh-a.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "945c41d4-cf17-43e5-acf8-b39dfd927ed5",
     "createdAt": "2026-12-15T12:58:55.698Z",
     "action": "submission-approved",
