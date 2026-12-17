@@ -1,0 +1,25 @@
+{
+  "id": "a9cc0ec2-40cd-4e66-83e7-d1f6b34a1ad0",
+  "name": "1000597136.jpg",
+  "originalName": "1000597136.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 217326,
+  "tags": [
+    "1000597136"
+  ],
+  "analysis": [
+    {
+      "keyword": "1000597136",
+      "status": "new",
+      "tag": "1000597136",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/a9cc0ec2-40cd-4e66-83e7-d1f6b34a1ad0-1000597136.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-17T13:46:59.442Z",
+  "status": "pending"
+}
