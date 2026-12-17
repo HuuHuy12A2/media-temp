@@ -1,0 +1,25 @@
+{
+  "id": "ad4c2e8f-f1da-4d3f-98b6-301e892dba16",
+  "name": "1000597277_edited.jpg",
+  "originalName": "1000597277_edited.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 642719,
+  "tags": [
+    "1000597277-Edited"
+  ],
+  "analysis": [
+    {
+      "keyword": "1000597277_edited",
+      "status": "new",
+      "tag": "1000597277-Edited",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/ad4c2e8f-f1da-4d3f-98b6-301e892dba16-1000597277_edited.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-17T13:36:55.999Z",
+  "status": "pending"
+}
