@@ -1,0 +1,49 @@
+{
+  "id": "53b0e7bb-59a1-45d6-a83f-afb91d98c0ba",
+  "name": "Nam-DH-CaNhan-Anh.jpg",
+  "originalName": "1000597277_edited.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 622349,
+  "tags": [
+    "Nam",
+    "DH",
+    "Ca Nhan",
+    "Anh"
+  ],
+  "analysis": [
+    {
+      "keyword": "Nam",
+      "status": "matched",
+      "tag": "Nam",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "DH",
+      "status": "matched",
+      "tag": "DH",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "CaNhan",
+      "status": "matched",
+      "tag": "Ca Nhan",
+      "score": 1,
+      "source": "normalized"
+    },
+    {
+      "keyword": "Anh",
+      "status": "matched",
+      "tag": "Anh",
+      "score": 1,
+      "source": "exact"
+    }
+  ],
+  "filePath": "files/53b0e7bb-59a1-45d6-a83f-afb91d98c0ba-Nam-DH-CaNhan-Anh.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-17T13:34:53.022Z",
+  "status": "pending"
+}
