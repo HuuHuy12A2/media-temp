@@ -1,5 +1,14 @@
 [
   {
+    "id": "bb21c2d4-0adb-4779-a99a-e870f46851e3",
+    "createdAt": "2026-12-18T05:15:16.229Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "5167e05c-970b-4601-852a-15cea825e76c",
+    "targetName": "TapThe-Nam-DH-Anh.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "1e808c67-5d26-46a4-b766-2c79e86091a9",
     "createdAt": "2026-12-18T05:13:47.132Z",
     "action": "submission-approved",
