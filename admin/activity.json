@@ -1,5 +1,14 @@
 [
   {
+    "id": "d2ada216-cf34-4125-90d3-c0ca93c9da01",
+    "createdAt": "2026-12-18T05:12:47.618Z",
+    "action": "submission-rejected",
+    "actor": "admin",
+    "targetId": "bfd37731-ed2b-4e4c-8350-10bae5ab5e9a",
+    "targetName": "1000597277_edited.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "1d78520e-9e53-4294-8c2e-20a090ee24e4",
     "createdAt": "2026-12-18T05:12:30.520Z",
     "action": "submission-rejected",
