@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "3e0375d0-2ee0-4685-91fc-91fb13b982e6",
+    "createdAt": "2026-12-18T12:52:20.199Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "f0a98bfc-8023-461e-a789-7c468037ade4",
+    "targetName": "Video.mp4",
+    "mediaType": "video"
+  }
+]
