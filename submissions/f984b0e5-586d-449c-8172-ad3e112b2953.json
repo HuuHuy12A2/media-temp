@@ -1,0 +1,25 @@
+{
+  "id": "f984b0e5-586d-449c-8172-ad3e112b2953",
+  "name": "IMG_3572.jpeg",
+  "originalName": "IMG_3572.jpeg",
+  "type": "image",
+  "extension": "jpeg",
+  "mimeType": "image/jpeg",
+  "size": 117512,
+  "tags": [
+    "Img-3572"
+  ],
+  "analysis": [
+    {
+      "keyword": "IMG_3572",
+      "status": "new",
+      "tag": "Img-3572",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/f984b0e5-586d-449c-8172-ad3e112b2953-IMG_3572.jpeg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-23T08:27:00.004Z",
+  "status": "pending"
+}
