@@ -1,0 +1,57 @@
+{
+  "id": "05bcaae4-03ce-490e-add5-17a066ef74bd",
+  "name": "E375F283-11C7-41DF-B8A1-BC5C7542A38F.mov",
+  "originalName": "E375F283-11C7-41DF-B8A1-BC5C7542A38F.mov",
+  "type": "video",
+  "extension": "mov",
+  "mimeType": "video/quicktime",
+  "size": 2548133,
+  "tags": [
+    "E375f283",
+    "11c7",
+    "41df",
+    "B8a1",
+    "Bc5c7542a38f"
+  ],
+  "analysis": [
+    {
+      "keyword": "E375F283",
+      "status": "new",
+      "tag": "E375f283",
+      "suggestions": [],
+      "source": "new"
+    },
+    {
+      "keyword": "11C7",
+      "status": "new",
+      "tag": "11c7",
+      "suggestions": [],
+      "source": "new"
+    },
+    {
+      "keyword": "41DF",
+      "status": "new",
+      "tag": "41df",
+      "suggestions": [],
+      "source": "new"
+    },
+    {
+      "keyword": "B8A1",
+      "status": "new",
+      "tag": "B8a1",
+      "suggestions": [],
+      "source": "new"
+    },
+    {
+      "keyword": "BC5C7542A38F",
+      "status": "new",
+      "tag": "Bc5c7542a38f",
+      "suggestions": [],
+      "source": "new"
+    }
+  ],
+  "filePath": "files/05bcaae4-03ce-490e-add5-17a066ef74bd-E375F283-11C7-41DF-B8A1-BC5C7542A38F.mov",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-23T08:27:25.788Z",
+  "status": "pending"
+}
