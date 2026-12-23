@@ -1,5 +1,14 @@
 [
   {
+    "id": "dfd3f388-f9cb-48c2-bef4-c6a7a017d37e",
+    "createdAt": "2026-12-23T08:27:04.784Z",
+    "action": "submission-created",
+    "actor": "visitor",
+    "targetId": "f984b0e5-586d-449c-8172-ad3e112b2953",
+    "targetName": "IMG_3572.jpeg",
+    "mediaType": "image"
+  },
+  {
     "id": "3e0375d0-2ee0-4685-91fc-91fb13b982e6",
     "createdAt": "2026-12-18T12:52:20.199Z",
     "action": "submission-approved",
