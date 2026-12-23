@@ -1,5 +1,14 @@
 [
   {
+    "id": "9d7a0790-52e1-4adf-a440-7da1e6af5341",
+    "createdAt": "2026-12-23T08:27:31.046Z",
+    "action": "submission-created",
+    "actor": "visitor",
+    "targetId": "05bcaae4-03ce-490e-add5-17a066ef74bd",
+    "targetName": "E375F283-11C7-41DF-B8A1-BC5C7542A38F.mov",
+    "mediaType": "video"
+  },
+  {
     "id": "9233393e-929b-4ee4-97b1-41c2fe749af4",
     "createdAt": "2026-12-23T08:27:18.928Z",
     "action": "submission-created",
