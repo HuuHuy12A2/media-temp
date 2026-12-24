@@ -1,5 +1,14 @@
 [
   {
+    "id": "6aa22cd1-2ed7-435e-90b9-183b2f7bb45f",
+    "createdAt": "2026-12-24T09:13:41.722Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "05bcaae4-03ce-490e-add5-17a066ef74bd",
+    "targetName": "Funny-12A2-Nam-Video-CaNhan.mov",
+    "mediaType": "video"
+  },
+  {
     "id": "9d7a0790-52e1-4adf-a440-7da1e6af5341",
     "createdAt": "2026-12-23T08:27:31.046Z",
     "action": "submission-created",
