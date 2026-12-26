@@ -1,5 +1,14 @@
 [
   {
+    "id": "09af7ff1-fa38-4710-8205-3faaedff4e17",
+    "createdAt": "2026-12-26T06:53:56.991Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "5f55ca30-2774-4690-b7cf-e28b3ff3ca4f",
+    "targetName": "DH-Nu-CaNhan-Anh.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "d5e3b190-83bc-4c58-8d9d-ed4b8564ff5f",
     "createdAt": "2026-12-26T06:52:44.442Z",
     "action": "submission-created",
