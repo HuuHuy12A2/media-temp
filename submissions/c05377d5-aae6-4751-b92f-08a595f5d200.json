@@ -1,0 +1,49 @@
+{
+  "id": "c05377d5-aae6-4751-b92f-08a595f5d200",
+  "name": "Nam-11A2-Anh-TapThe.jpg",
+  "originalName": "1000597519.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 141604,
+  "tags": [
+    "Nam",
+    "11A2",
+    "Anh",
+    "Tap The"
+  ],
+  "analysis": [
+    {
+      "keyword": "Nam",
+      "status": "matched",
+      "tag": "Nam",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "11A2",
+      "status": "matched",
+      "tag": "11A2",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "Anh",
+      "status": "matched",
+      "tag": "Anh",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "TapThe",
+      "status": "matched",
+      "tag": "Tap The",
+      "score": 1,
+      "source": "normalized"
+    }
+  ],
+  "filePath": "files/c05377d5-aae6-4751-b92f-08a595f5d200-Nam-11A2-Anh-TapThe.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-26T06:52:30.299Z",
+  "status": "pending"
+}
