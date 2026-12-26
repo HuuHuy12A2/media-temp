@@ -1,0 +1,49 @@
+{
+  "id": "5f55ca30-2774-4690-b7cf-e28b3ff3ca4f",
+  "name": "DH-Nu-CaNhan-Anh.jpg",
+  "originalName": "1000597485.jpg",
+  "type": "image",
+  "extension": "jpg",
+  "mimeType": "image/jpeg",
+  "size": 525696,
+  "tags": [
+    "DH",
+    "Nu",
+    "Ca Nhan",
+    "Anh"
+  ],
+  "analysis": [
+    {
+      "keyword": "DH",
+      "status": "matched",
+      "tag": "DH",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "Nu",
+      "status": "matched",
+      "tag": "Nu",
+      "score": 1,
+      "source": "exact"
+    },
+    {
+      "keyword": "CaNhan",
+      "status": "matched",
+      "tag": "Ca Nhan",
+      "score": 1,
+      "source": "normalized"
+    },
+    {
+      "keyword": "Anh",
+      "status": "matched",
+      "tag": "Anh",
+      "score": 1,
+      "source": "exact"
+    }
+  ],
+  "filePath": "files/5f55ca30-2774-4690-b7cf-e28b3ff3ca4f-DH-Nu-CaNhan-Anh.jpg",
+  "subAlbumIds": [],
+  "createdAt": "2026-12-26T06:52:40.988Z",
+  "status": "pending"
+}
