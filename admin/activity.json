@@ -1,5 +1,14 @@
 [
   {
+    "id": "13c4b50d-c942-430a-bb93-f7f9307ae543",
+    "createdAt": "2026-12-26T06:54:22.026Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "c05377d5-aae6-4751-b92f-08a595f5d200",
+    "targetName": "Nam-11A2-Anh-TapThe.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "2c734dd3-ce39-449b-b40c-3dd882f77981",
     "createdAt": "2026-12-26T06:54:11.495Z",
     "action": "submission-approved",
