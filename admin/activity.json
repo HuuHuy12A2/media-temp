@@ -1,5 +1,14 @@
 [
   {
+    "id": "2c734dd3-ce39-449b-b40c-3dd882f77981",
+    "createdAt": "2026-12-26T06:54:11.495Z",
+    "action": "submission-approved",
+    "actor": "admin",
+    "targetId": "3258fb57-12f8-4c6e-9745-77407970d45a",
+    "targetName": "Anh-TapThe-12A2-3.jpg",
+    "mediaType": "image"
+  },
+  {
     "id": "09af7ff1-fa38-4710-8205-3faaedff4e17",
     "createdAt": "2026-12-26T06:53:56.991Z",
     "action": "submission-approved",
